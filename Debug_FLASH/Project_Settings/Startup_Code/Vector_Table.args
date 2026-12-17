@@ -1,0 +1,13 @@
+-c
+-I../RTD/include
+-I"C:/Users/hatim/workspaceS32DS.3.6.8/GNSS_SD_CAN_IMU/board"
+-x assembler-with-cpp
+-ggdb3
+-mcpu=cortex-m7
+-mthumb
+-mlittle-endian
+-mfloat-abi=hard
+-mfpu=fpv5-sp-d16
+-specs=nano.specs
+-specs=nosys.specs
+--sysroot="C:/NXP/FRDM_Automotive_S32K3_S32M27_Board_Installation_Package_2026_08/S32DS.3.6.8/S32DS/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/arm-none-eabi/lib"
